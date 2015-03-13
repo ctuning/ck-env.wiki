@@ -5,20 +5,6 @@
 = Current status =
 * Testing stage (stable, pre-release state) since 2015/02/13
 
-= Compatibility =
-* Linux, Windows, Android
-
-= Installation =
-* ck add repo:ck-env --shared --quiet
-
-We suggest to add environment variable for CK package installations:
-
-* Linux: ''export CK_TOOLS=[path]''
-* Windows: ''set CK_TOOLS=[path]''
-
-= Update =
-* ck pull repo:ck-env
-
 = Description =
 Researchers spend considerable amount of time connecting various
 existing software together and then dealing with ever changing
@@ -44,6 +30,20 @@ Other software descriptions and packages can be easily exchanged
 as CK repositories via GITHUB ...
 
 This concept is described here: https://hal.inria.fr/hal-01054763
+
+= Compatibility =
+* Linux, Windows, Android
+
+= Installation =
+* ck add repo:ck-env --shared --quiet
+
+We suggest to add environment variable for CK package installations:
+
+* Linux: ''export CK_TOOLS=[path]''
+* Windows: ''set CK_TOOLS=[path]''
+
+= Update =
+* ck pull repo:ck-env
 
 = Dependencies =
 == Android ==
