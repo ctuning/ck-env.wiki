@@ -31,6 +31,8 @@ as CK repositories via GITHUB ...
 
 This concept is described here: https://hal.inria.fr/hal-01054763
 
+Usage scenarios will be available [[usage|here]]
+
 = Compatibility =
 * Linux, Windows, Android
 
