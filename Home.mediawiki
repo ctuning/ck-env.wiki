@@ -45,8 +45,6 @@ as CK repositories via GITHUB ...
 
 This concept is described here: https://hal.inria.fr/hal-01054763
 
-Further info: https://github.com/ctuning/ck-env/wiki
-
 = Dependencies =
 == Android ==
 * adb
